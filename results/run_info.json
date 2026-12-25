@@ -1,0 +1,26 @@
+{
+  "config": {
+    "epochs": 30,
+    "batch_size": 128,
+    "lr": 0.1,
+    "weight_decay": 0.0005,
+    "n_ensemble": 5,
+    "mc_passes": 30,
+    "p_fc": 0.3,
+    "p_conv": 0.1,
+    "val_size": 5000,
+    "n_bins": 15,
+    "ood_n": 10000,
+    "seed": 0,
+    "data_dir": "/kaggle/working/data",
+    "ckpt_dir": "/kaggle/working/ckpt",
+    "out_dir": "/kaggle/working/results"
+  },
+  "temperatures": [
+    1.4356223344802856,
+    1.4076921939849854,
+    1.4060970544815063,
+    1.4210948944091797,
+    1.3912675380706787
+  ]
+}
