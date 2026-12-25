@@ -1,0 +1,13 @@
+# data and model checkpoints are re-created by the notebook
+data/
+ckpt/
+ckpt_quick/
+results_quick/
+*.pt
+*.pth
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
